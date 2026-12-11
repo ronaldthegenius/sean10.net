@@ -148,10 +148,6 @@ function openPreview(productId) {
         <div class="price-container">
             <span> <del>${product.oldPrice}</del> - ${product.newPrice}</span>
         </div>
-           <div class="name">
-            <span id="Mybasket">DROP IN basket <i class="bi bi-cart4"></i></span>
-        </div>
-            <button class="fav-icon" data-id="${product.id}">♡</button> 
 
 
 
