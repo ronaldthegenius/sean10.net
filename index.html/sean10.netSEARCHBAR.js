@@ -107,9 +107,6 @@ function renderSearchBar() {
                     aria-label="Search products"
                 >
 
-                <button class="search-btn search-image-btn" id="imageSearchBtn" title="Search by image">
-                    🖼️
-                </button>
 
                 <button class="search-btn search-voice" id="voiceBtn" title="Voice search">
                     🎤
@@ -132,7 +129,7 @@ function renderSearchBar() {
         <div class="image-upload-modal" id="imageUploadModal" style="display:none;">
             <div class="modal-content">
                 <button class="modal-close" id="modalCloseBtn">✕</button>
-                <h2>🖼️ Search by Image</h2>
+                
                 <p>Upload a photo to find similar products</p>
 
                 <div class="image-drop-zone" id="imageDropZone">
