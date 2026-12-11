@@ -116,6 +116,25 @@ function openPreview(productId) {
     // Start of preview
     previewContainer.innerHTML = `
     <div class="preview active">
+
+    
+
+      <!--   mode Toggle -->
+  <div class="backgroundPreview_mode_toggle">
+    <div class="strike"><strike>change background</strike></div>
+
+    <select class="button" id="backgroundPreview_mode_toggle">
+      <option value="#fff">default white</option>
+      <option value="#000">black</option>
+    </select>
+  </div>
+  <!--   modeToggle -->
+
+
+
+
+
+
         <i class="fas fa-times" onclick="closePreview()"></i>
         <h2>Product Details</h2>
         ${product.name ? `<h3>${product.name}</h3>` : ''}
@@ -156,12 +175,8 @@ function openPreview(productId) {
     </ul>
   </div>
 
-  <!-- Global Dark Mode Toggle -->
-  <label class="dark-mode-toggle" style="position: fixed; top: 10px; right: 10px; z-index: 9999;">
-    <input type="checkbox" id="globalDarkModeToggle">
-    <span class="toggle-slider"></span>
-    <span style="margin-left: 10px;">Dark Mode</span>
-  </label>
+
+  
            
   <!-- EMAIL SELLER FORM -->
   ${product.sellerEmail ? `<div class="emailSeller" data-product-id="${product.id}">

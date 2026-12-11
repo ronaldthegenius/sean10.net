@@ -1,0 +1,76 @@
+
+
+.backgroundPreview_mode_toggle{
+    display: inline-block;
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    word-spacing: 10px;
+    margin-top: 10px;
+    /* float: right; */
+    margin: 1em;
+    border: 1px solid #fff;
+    box-shadow: 4px 5px #999;
+    background: #fff;
+    border-radius: 8px;
+    padding: 2px;
+
+}
+
+
+.previewBackground .strike{
+    text-transform: lowercase;
+    /* background: #fff; */
+    color: green;
+    font-size: clamp(0.75rem, 0.7rem + 0.5vw, 0.4125rem);
+    font-family: cursive;
+    font-weight: bolder;
+    padding: 4px;
+    word-spacing: 1px;
+}
+
+
+.previewBackground .button{
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    display: flex;
+    flex-wrap: wrap;
+    /* border-radius: 10px; */
+    background-color: #fff;
+    color: #000;
+    font-size: clamp(0.75rem, 0.7rem + 0.5vw, 0.4125rem);
+    font-weight: 700;
+    word-spacing: 2px;
+}
+.previewBackground .button option{
+    border-radius: 20px !important;
+    padding: 4px;
+    font-size: clamp(0.75rem, 0.7rem + 0.5vw, 0.8125rem);
+    font-weight: bolder;
+    background: rgba(255, 255, 255, 0.2);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    /* border-radius: 10px; */
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: green;
+}
+.previewBackground .button:hover{
+    color: green;
+    background: #fff;
+    font-weight: 300;
+    font-family: "poppins",sans-serif;
+    font-size: clamp(0.85rem, 0.7rem + 0.5vw, 0.8125rem);
+}
+ .previewBackground .button .default_white{
+    background: #fff;
+    color: green;
+}
+ .previewBackground .button  .black{
+    background: #000;
+    color: #fff;
+}
+
+

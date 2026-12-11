@@ -5,89 +5,14 @@
 
 
 
-  /* ============================================
-           CSS VARIABLES - Light & Dark Themes
-           ============================================ */
-      :root {
-            --bg-primary: #f5f7fa;
-            --bg-secondary: #ffffff;
-            --bg-tertiary: #f0f0f0;
-            --text-primary: #2c3e50;
-            --text-secondary: #333333;
-            --text-muted: #666666;
-            --text-light: #999999;
-            --border-color: #e0e0e0;
-            --border-light: #f5f5f5;
-            --shadow-color: rgba(0, 0, 0, 0.1);
-            --shadow-dark: rgba(0, 0, 0, 0.15);
-            --accent-color: #4CAF50;
-            --accent-hover: #45a049;
-            --danger-color: #ff4444;
-            --danger-hover: #cc0000;
-            --highlight-color: #ffeb3b;
-            --card-bg: #000;
-            --main-bg: #000;
-            --hover-bg: #f5f7fa;
-            --scrollbar-track: #f5f5f5;
-            --scrollbar-thumb: #cccccc;
-            --modal-overlay: rgba(0, 0, 0, 0.7);
-            --toggle-bg: #cccccc;
-            --toggle-dot: #ffffff;
-        }
-      
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
-            background: var(--bg-primary);
-            color: var(--text-primary);
-            padding: 20px;
-            min-height: 100vh;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        /* ===== HEADER ===== */
-        .header {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 30px;
-            flex-wrap: wrap;
-            gap: 15px;
-        }
-
-        .header h1 {
-            color: var(--text-primary);
-            font-weight: 700;
-            font-size: 28px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .header-actions {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-
 
 :root {
-  --bg-color:#333;
+  --bg-color:#000;
   --second-bg-color:#1913468b;
   --text-color:#ededed;
   --main-color:#aa0e9ae0;
   --sean-color:yellowgreen;
+  --sean10_defaultBackground:#333;
 }
 
 *{
@@ -166,7 +91,7 @@ body  {
     /* height:calc( 100vh-280px);
     top: 280px; */
     height:calc( 100vh-500px);
-     top: 500px;
+     /* top: 500px; */
    height: 100vh;
     height: 100dvh;
     align-items: center;
@@ -1005,7 +930,7 @@ text-align: center;
     display: none; /* Hidden until targeted */
     justify-content: center;
     align-items: center;
-    padding: 2rem;
+    padding: 0.2rem;
     text-align: center;
     font-weight: 600;
     background: #fff;
@@ -1569,13 +1494,16 @@ text-align: center;
 }
 
 .full-image {
-    width: 80dvw;
+    width: 70dvw;
     height: 80dvh;
     display: block;
     background: #000;
     border-radius: 10px;
     border: 2px solid white;
     object-fit: contain;
+    padding: 0.2em;
+    margin: 1em;
+    resize: both;
 }
 
 
@@ -1587,6 +1515,7 @@ text-align: center;
     border: 1px dotted red;
     background: green;
     right: 5px;
+    margin: 0.4rem;
     color: yellow;
     font-size: 50px;
     padding: 2px;
@@ -1784,7 +1713,11 @@ text-align: center;
  
   /* start of navButton */
   #navButton{
-           border-top: outset;
+        top: 20dvh;
+        top: 20vh;
+        bottom: 50vh;
+        bottom: 50dvh;
+        border-top: outset;
         z-index: 999999999;
         position: sticky;
         margin-top: 150px;

@@ -29,7 +29,7 @@
     flex-wrap: wrap;
     justify-content: space-evenly;
     align-items: center;
-    gap: 2.2em; /*spacing between buttons */
+     gap: 2.2em; /* spacing between buttons */
     font-weight: 900;
     font-family: 'poppins', sans-serif;
     max-width: fit-content;/* so the box hugs the buttons instead of stretching */
@@ -42,6 +42,11 @@
 }
 
  .sellBTNS{
+    display: flex;
+    flex-wrap: wrap;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
     text-transform: capitalize;
     cursor: pointer;
     border-radius: 10px 20px;
