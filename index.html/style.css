@@ -919,7 +919,6 @@ text-align: center;
     /* border-radius: 10% 50% 10% 50% / 50% 10% 50% 10%; */
     border: 1px solid rgba(255, 255, 255, 0.3);
     box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
-    
    /* end of glass */
 }
 
@@ -940,11 +939,12 @@ text-align: center;
     aspect-ratio: 1 / 1;
     object-fit: cover;
     height: auto;
-    min-height: 100vh;
-    height: 100dvh;
+    min-height: 97vh;
+    height: 97dvh;
     max-width: 600px;
     border-radius: 12px;
     bottom: 1.2em;
+    top: 0.1em;
     /* Sidebar is 100% of the screen height */
     overflow-y: auto;   /* Scroll only if there are too many items */
     overflow-x: hidden; /* Prevent horizontal shifting/scrolling */
