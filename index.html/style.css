@@ -936,12 +936,12 @@ text-align: center;
     font-weight: 600;
     background: #fff;
     position: relative;
-    width: 90%;
-    aspect-ratio: 1/1;
+    width: 100%;
+    aspect-ratio: 1 / 1;
     object-fit: cover;
     height: auto;
-    min-height: 80vh;
-    height: 80dvh;
+    min-height: 100vh;
+    height: 100dvh;
     max-width: 600px;
     border-radius: 8px;
     /* Sidebar is 100% of the screen height */
