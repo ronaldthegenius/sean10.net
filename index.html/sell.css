@@ -22,17 +22,18 @@
 
 #sell {
   border: 1px solid green;
-    margin: 1em auto;/* was -3em top / 3em bottom — now balanced */
-    padding: 0.8em 1em;/* real breathing room, but small */
+    margin: 0.2em auto;
+    padding: 1px 12px;
     border-radius: 20px;
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-evenly;
     align-items: center;
-     gap: 2.2em; /* spacing between buttons */
+    text-align: center;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px;
     font-weight: 900;
     font-family: 'poppins', sans-serif;
-    max-width: fit-content;/* so the box hugs the buttons instead of stretching */
+    max-width: fit-content;
     margin-bottom: 3em;
     margin-top: -3em;
 }
@@ -347,11 +348,12 @@
 
       #sell {
       display: flex;
-      justify-content: center;
-      /* flex-wrap: wrap; */
-     padding: 1px;/*real breathing room, but small */
-     gap: 1px;/* spacing between buttons */
-    max-width: fit-content;/* so the box hugs the buttons instead of stretching */
+        justify-content: center;
+        align-items: center;
+        flex-wrap: wrap;
+        text-align: center;
+        padding: 4px 2px;
+        gap: 1px;
 }
         .sellSection mark, .sellSection h1, .sellSection h2,.sellSection strong {
           /* font-family: 'Courier New', Courier, monospace; */
