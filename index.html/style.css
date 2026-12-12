@@ -931,7 +931,7 @@ text-align: center;
     display: none; /* Hidden until targeted */
     justify-content: center;
     align-items: center;
-    padding: 0.2rem;
+    padding: 1rem;
     text-align: center;
     font-weight: 600;
     background: #fff;
@@ -943,7 +943,8 @@ text-align: center;
     min-height: 100vh;
     height: 100dvh;
     max-width: 600px;
-    border-radius: 8px;
+    border-radius: 12px;
+    bottom: 1.2em;
     /* Sidebar is 100% of the screen height */
     overflow-y: auto;   /* Scroll only if there are too many items */
     overflow-x: hidden; /* Prevent horizontal shifting/scrolling */
