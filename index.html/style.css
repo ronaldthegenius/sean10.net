@@ -1113,7 +1113,7 @@ text-align: center;
     justify-content: center;
     text-align: center;
     color: #000;
-    font-size: clamp(1.2em, calc(5vh + 1em), 1em);
+    font-size: clamp(1em, calc(5vh + 1em), 1em);
     font-weight: 800;
     margin: 4em;
     text-decoration: none;
@@ -1150,7 +1150,7 @@ text-align: center;
     text-align: center;
     color: #000;
     background: #ccc;
-    font-size: clamp(1.2em, calc(5vh + 1em), 1em);
+    font-size: clamp(1em, calc(5vh + 1em), 1em);
     font-weight: bolder;
     /* padding: 3px; */
     margin: 1em;
@@ -1385,13 +1385,25 @@ text-align: center;
     text-align: center;
     color: #000;
     background: #ccc;
-    font-size: clamp(1.3em, calc(1vh + 1em), 1em);
+    font-size: clamp(1.2em, calc(1vh + 1em), 1em);
     font-weight: bolder;
     margin-top: 1em;
     text-transform: uppercase;
     text-decoration: underline #fff;
 }
 
+
+.products-preview  strong{
+         padding: 01em 2em;
+    display: flex;
+    flex-wrap: wrap;
+    /* margin-bottom: 0.2em; */
+    text-align: center;
+    align-items: center;
+    justify-items: center;
+    box-shadow: 2px 4px #978;
+    border-radius: 20px;
+}
 
 .products-preview  .paragraph_details{
          padding: 01em 2em;
@@ -1406,7 +1418,7 @@ text-align: center;
 }
 
 .products-preview  .paragraph_details p{
-   color: green;
+  padding: 1px 8px;color: green;
    background: #fff;
     font-size: clamp(1em, calc(1vh + 1em), 1em);
     font-weight: 800;
