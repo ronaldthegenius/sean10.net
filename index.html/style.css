@@ -1409,7 +1409,7 @@ text-align: center;
    color: green;
    background: #fff;
     font-size: clamp(1em, calc(1vh + 1em), 1em);
-    font-weight: 100;
+    font-weight: 800;
     text-align: initial;
     font-family: cursive;
     text-transform: lowercase;
