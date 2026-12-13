@@ -51,7 +51,7 @@ const myProducts = [
     "battery": "batteryLIFE",
     "batteryLIFE": "with scale of 1-10 is 7",
     "details": [
-      "MACBOOK AIR  retina, 13-inch,  2018"
+      "\n\nMACBOOK AIR  retina, \t13-inch,  2018"
     ],
     "noteDetails": "note",
     "note": "price negotiable, slightly used but fully functional",

@@ -148,8 +148,16 @@ function openPreview(productId) {
         <div class="price-container">
             <span> <del>${product.oldPrice}</del> - ${product.newPrice}</span>
         </div>
+           <div class="name">
+            <span id="Mybasket">DROP IN basket <i class="bi bi-cart4"></i></span>
+        </div>
+            <button class="fav-icon" data-id="${product.id}">♡</button> 
 
-
+  <nav>
+  <a href="favorites.html" class="nav-fav">
+    ♥️ Favorites (<span class="fav-count">0</span>)
+  </a>
+</nav>
 
   <div class="contact_seller" id="seller">
     <h3>contact seller below</h3>
@@ -230,7 +238,19 @@ function openPreview(productId) {
             ${product.keypad ? `<div class="laptopsDetails">${product.keypad}<span><b>${product.keypadLight}</b></span></div>` : ''}
             ${product.battery ? `<div class="laptopsDetails">${product.battery}<span><b>${product.batteryLIFE}</b></span></div>` : ''}
 
-            ${product.details ? `<div class="paragraph"><b>${product.details}</b></div>` : ''}
+            ${product.details ? `
+              <div class="paragraph_details">
+               ${Array.isArray(product.details)
+                ? product.details.map(details => `<p>${details}</p>`).join('')
+                : product.details.split('\n\n').map(details => `<p>${details}</p>`).join('')
+              }
+              </div>
+              ` : ''}
+
+
+
+
+            
             ${product.noteDetails ? `<div class="noteTitle">${product.noteDetails}</div>` : ''} 
             ${product.note ? `<div class="note">${product.note}</div>` : ''}
         </div>
