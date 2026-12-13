@@ -2098,6 +2098,13 @@ header  .buttons   .all:hover{
    /*  */
 }
 
+.products-preview .paragraph_details {
+  /*  */
+}
+
+.products-preview .paragraph_details p{
+  font-family: "poppins",sans-serif;
+}
 
 .products-preview  .paragraph{
    font-family: "poppins",sans-serif;
