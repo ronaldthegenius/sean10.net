@@ -50,8 +50,9 @@ const myProducts = [
     "keypadLight": "yes|its white",
     "battery": "batteryLIFE",
     "batteryLIFE": "with scale of 1-10 is 7",
+     "descriptionTitle": "descriptions",
     "details": [
-      "\n\nMACBOOK AIR  retina, \t13-inch,  2018"
+      "MACBOOK AIR  retina, 13-inch,  2018"
     ],
     "noteDetails": "note",
     "note": "price negotiable, slightly used but fully functional",

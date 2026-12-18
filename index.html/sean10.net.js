@@ -141,17 +141,22 @@ function openPreview(productId) {
         <div class="image-gallery">
             <div class="gallery-grid">
                 ${galleryHTML} 
-                <p class="water-mark">sean10.net</p>
             </div>
           ${product.span && product.h4 ? `<div class="span"><span>${product.span}</span><h4>${product.h4}</h4></div>` : ''}
         </div>
         <div class="price-container">
             <span> <del>${product.oldPrice}</del> - ${product.newPrice}</span>
         </div>
-          
-           
+           <div class="name">
+            <span id="Mybasket">DROP IN basket <i class="bi bi-cart4"></i></span>
+        </div>
+            <button class="fav-icon" data-id="${product.id}">♡</button> 
 
- 
+  <nav>
+  <a href="favorites.html" class="nav-fav">
+    ♥️ Favorites (<span class="fav-count">0</span>)
+  </a>
+</nav>
 
   <div class="contact_seller" id="seller">
     <h3>contact seller below</h3>
@@ -232,11 +237,11 @@ function openPreview(productId) {
             ${product.keypad ? `<div class="laptopsDetails">${product.keypad}<span><b>${product.keypadLight}</b></span></div>` : ''}
             ${product.battery ? `<div class="laptopsDetails">${product.battery}<span><b>${product.batteryLIFE}</b></span></div>` : ''}
 
-            ${product.details ? `
-              <div class="paragraph_details">
+            ${product.details ? ` 
+              <div class="paragraph_details"> 
                ${Array.isArray(product.details)
-                ? product.details.map(details => `<p>${details}</p>`).join('')
-                : product.details.split('\n\n').map(details => `<p>${details}</p>`).join('')
+                ? product.details.map(details => `<b><p>${details}</p></b>`).join('')
+                : product.details.split('\n\n').map(details => `<b><p>${details}</p></b>`).join('')
               }
               </div>
               ` : ''}
@@ -252,6 +257,7 @@ function openPreview(productId) {
         <div class="modal" id="productImageModal" style="display:none;">
             <div class="modal-content">
                 <img class="full-image" id="productFullImage" src="" alt="Full view">
+                 <div class="watermark">sean10.net</div>
                 <button class="close-btn" onclick="closeFullImage()">&times;</button>
             </div>
         </div>
