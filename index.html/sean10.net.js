@@ -1,24 +1,38 @@
 
 
 // --- VENDOR LOCK SYSTEM ---
+const VENDORS_LOCK_STORAGE_KEY = "vendorsLock";
 let vendorsLock = {};
 
-async function applyVendorLock() {
+function applyVendorLock(products = myProducts) {
   try {
-    const res = await fetch('/vendors.json?v=' + Date.now());
-    vendorsLock = await res.json();
-  } catch(e) {
-    console.warn("vendors.json not found, showing all");
+    const raw = localStorage.getItem(VENDORS_LOCK_STORAGE_KEY);
+    if (!raw) {
+      console.warn("vendorsLock not found in localStorage, showing all");
+      vendorsLock = {};
+      return products;
+    }
+
+    const parsed = JSON.parse(raw);
+    vendorsLock = parsed && typeof parsed === "object" && !Array.isArray(parsed)
+      ? parsed
+      : {};
+  } catch (e) {
+    console.warn("Invalid vendorsLock in localStorage, showing all:", e);
     vendorsLock = {};
-    return myProducts;
+    return products;
   }
 
-  return myProducts.filter(p => {
+  return products.filter(p => {
     const v = vendorsLock[p.vendor];
-    if (!v) return true; // your own products without vendor field
-    return v.status === 'active' && Date.now() < v.expiresAt;
+    if (!v) return true;
+    const expiresAt = Number(v.expiresAt);
+    const notExpired = Number.isFinite(expiresAt) ? Date.now() < expiresAt : false;
+    return v.status === "active" && notExpired;
   });
 }
+
+
 
 // ============================================
 // PRODUCT RENDERER
@@ -141,13 +155,32 @@ function openPreview(productId) {
         <div class="image-gallery">
             <div class="gallery-grid">
                 ${galleryHTML} 
+
+   ${product['video-fallback'] ? `
+  <div id="player-container">
+    <video id="mini-player" width="200" height="120" controls preload="metadata"></video>
+  </div>
+` : ''}
+
+
             </div>
+
+
           ${product.span && product.h4 ? `<div class="span"><span>${product.span}</span><h4>${product.h4}</h4></div>` : ''}
         </div>
         <div class="price-container">
             <span> <del>${product.oldPrice}</del> - ${product.newPrice}</span>
         </div>
-          
+           <div class="name">
+            <span id="Mybasket">DROP IN basket <i class="bi bi-cart4"></i></span>
+        </div>
+            <button class="fav-icon" data-id="${product.id}">♡</button> 
+
+  <nav>
+  <a href="favorites.html" class="nav-fav">
+    ♥️ Favorites (<span class="fav-count">0</span>)
+  </a>
+</nav>
 
   <div class="contact_seller" id="seller">
     <h3>contact seller below</h3>
@@ -248,7 +281,7 @@ function openPreview(productId) {
         <div class="modal" id="productImageModal" style="display:none;">
             <div class="modal-content">
                 <img class="full-image" id="productFullImage" src="" alt="Full view">
-                 <div class="watermark">sean10.net</div>
+            ${product.vendor ? `<div class="watermark">${product.vendor}</div>` : ''} 
                 <button class="close-btn" onclick="closeFullImage()">&times;</button>
             </div>
         </div>

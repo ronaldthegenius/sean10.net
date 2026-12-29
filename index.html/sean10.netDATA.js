@@ -197,6 +197,7 @@ const myProducts = [
   // START OF SEAN10 ITEMS
   {
     "id": "chargers ",
+    "vendor": "#sean10.",
     "class": "used",
     "name": "acer AC/DC adapter",
     "category": "chargers  used_items",
@@ -228,6 +229,7 @@ const myProducts = [
   },
   {
     "id": "electronics 1 ",
+    "vendor": "#sean10.",
     "class": "new",
     "name": "power disconnector",
     "category": "electronics  new_items",
@@ -252,6 +254,7 @@ const myProducts = [
   },
   {
     "id": "electronics 2 ",
+    "vendor": "#sean10.",
     "class": "new",
     "name": "Type‑C Foldable Phone Holder Adapter",
     "category": "electronics  new_items",
@@ -283,6 +286,7 @@ const myProducts = [
   },
   {
     "id": "rides ",
+    "vendor": "martin asiimwe",
     "class": "new",
     "name": "martin riders",
     "category": "rides  new_items",
@@ -304,6 +308,7 @@ const myProducts = [
   },
   {
     "id": "controllers 1",
+    "vendor": "#sean10.",
     "class": "used",
     "name": "ds4 controller",
     "category": "game_controllers  gaming used_items",
@@ -332,6 +337,7 @@ const myProducts = [
   },
   {
     "id": "evisa ",
+    "vendor": "#sean10.",
     "class": "new",
     "name": "uae 2 year visas",
     "category": "evisa kampala new_items",
@@ -358,6 +364,7 @@ const myProducts = [
   },
   {
     "id": "batteries",
+    "vendor": "#sean10.",
     "class": "used",
     "name": "rechargeable batteries",
     "category": "batteries  used_items new_items",
@@ -386,6 +393,7 @@ const myProducts = [
   },
   {
     "id": "chargers",
+    "vendor": "#sean10.",
     "class": "used",
     "name": "camelion charger",
     "category": "chargers used_items new_items",
@@ -411,6 +419,7 @@ const myProducts = [
   },
   {
     "id": "controllers 2",
+    "vendor": "#sean10.",
     "class": "used",
     "name": "xbox xseries controller",
     "category": "controllers gaming used_items",
@@ -440,6 +449,7 @@ const myProducts = [
   },
   {
     "id": "laptops 1",
+    "vendor": "#sean10.",
     "class": "used",
     "name": "msi Gs63 stealth 8re",
     "brand": "msi",
@@ -503,6 +513,7 @@ const myProducts = [
   },
   {
     "id": "laptops 2",
+    "vendor": "#sean10.",
     "class": "used",
     "name": "hp zbook",
     "brand": "hp", // <-- Add brand property for subcategory filtering
@@ -551,6 +562,7 @@ const myProducts = [
   },
   {
     "id": "consoles",
+    "vendor": "#sean10.",
     "class": "used",
     "name": "console",
     "category": "consoles gaming used_items",
@@ -577,6 +589,7 @@ const myProducts = [
   },
   {
     "id": "game_controllers",
+    "vendor": "#sean10.",
     "class": "used",
     "name": "xbox 1 controllers",
     "category": "game_controllers gaming used_items",
@@ -603,6 +616,7 @@ const myProducts = [
   },
   {
     "id": "gaming",
+    "vendor": "#sean10.",
     "class": "new",
     "name": "xbox xseries controllers cover",
     "category": "gaming new_items",
@@ -628,6 +642,7 @@ const myProducts = [
   },
   {
     "id": "workshop_tools",
+    "vendor": "#sean10.",
     "class": "new",
     "name": "ct 1 coil tester",
     "category": "workshop_tools new_items",
@@ -659,6 +674,7 @@ const myProducts = [
   // START OF RICHARD DARLINGTON ITEMS
   {
     "id": "autommotives",
+    "vendor": "richard darlington",
     "class": "new",
     "name": "rich autommotives",
     "category": "autommotives new_items used_items",
