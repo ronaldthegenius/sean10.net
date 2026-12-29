@@ -454,8 +454,15 @@ const myProducts = [
       "/images/used-pack/thumbnails/sean thumbnails/msi 4.jpeg",
       "/images/used-pack/thumbnails/sean thumbnails/msi 3.jpeg",
       "/images/used-pack/thumbnails/sean thumbnails/msi 2.jpeg",
-      "/images/used-pack/thumbnails/sean thumbnails/msi 1.jpeg"
+      "/images/used-pack/thumbnails/sean thumbnails/msi 1.jpeg",
+      "/images/used-pack/thumbnails/sean thumbnails/msi 10.jpg",
+      "/images/used-pack/thumbnails/sean thumbnails/msi 11.jpg",
+      "/images/used-pack/thumbnails/sean thumbnails/msi 13.jpg",
+      "/images/used-pack/thumbnails/sean thumbnails/msi 14.jpg",
+      "/images/used-pack/thumbnails/sean thumbnails/msi 15.jpg"
     ],
+    
+    "video-fallback" :"true",
     "h4": "1 piece available",
     "whatsappNumber": "256750812318?text=Hello%20s̸e̸a̸n̸10.%21%20I%20need%20your%20item%20please%20can%20we%20negotiate%20?.",
     "phoneNumber": "256750812318",
@@ -491,8 +498,8 @@ const myProducts = [
     ],
     "noteDetails": "note",
     "note": "price negotiable",
-    "oldPrice": "1.600.000ugsh",
-    "newPrice": "1.450.000ugsh"
+    "oldPrice": "2.200.000ugsh",
+    "newPrice": "1.800.000ugsh"
   },
   {
     "id": "laptops 2",
